@@ -1,0 +1,352 @@
+/* Header Styles */
+.header {
+    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-top {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 15px 0;
+}
+
+.header-row1,
+.header-row2 {
+    display: flex;
+    align-items: center;
+}
+
+.header-row1 {
+    padding-bottom: 5px;
+    justify-content: space-between;
+
+}
+
+.header-row2 {
+    padding-top: 5px;
+}
+
+.header-row1 .logo {
+    flex: 1;
+    justify-content: flex-start;
+}
+
+.header-row1 .user-name,
+.header-row1 .login-btn {
+    justify-content: flex-end;
+}
+
+.header-row2 .menu-toggle {
+    order: 1;
+    margin-right: 10px;
+}
+
+.header-row2 .search-box {
+    flex: 1;
+    order: 2;
+    margin: 0 auto;
+    max-width: 800px;
+
+}
+
+.header-row2 .cart-icon {
+    order: 3;
+    /* margin-left: 10px; */
+    margin-right: 10px;
+}
+
+.logo a {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i {
+    font-size: 32px;
+}
+
+.search-box {
+    flex: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.search-box form {
+    display: flex;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    background: #1976D2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.search-box button:hover {
+    background: #1565C0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* drop down Profile */
+.user-menu {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.user-name {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.user-name:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.dropdown {
+    position: absolute;
+    right: 0;
+    top: 110%;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    min-width: 180px;
+    display: none;
+    z-index: 1000;
+}
+
+.dropdown a {
+    display: block;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.dropdown a:hover {
+    background-color: #fef3ed;
+    color: #FF6B35;
+}
+
+/* Riêng cho nút Đăng xuất */
+.dropdown a#sign_out:hover {
+    background-color: #ff0000;
+    color: white;
+    border-radius: 8px;
+}
+
+/* end drop down profile */
+
+.cart-icon {
+    position: relative;
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #E53E3E;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.login-btn {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.login-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Navigation */
+.main-nav {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.main-nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Header */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        padding: 10px 0;
+    }
+
+    .header-row1,
+    .header-row2 {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .header-row1 .logo {
+        justify-content: flex-start;
+    }
+
+    .header-row1 .user-name,
+    .header-row1 .login-btn {
+        justify-content: flex-end;
+    }
+
+    .header-row2 {
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .header-row2 .menu-toggle {
+        display: block;
+        margin-right: 10px;
+    }
+
+    .header-row2 .search-box {
+        flex: 1;
+        margin: 0 10px;
+        min-width: 0;
+    }
+
+    .header-row2 .cart-icon {
+        margin-left: 10px;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #FF6B35;
+        z-index: 1001;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .main-nav.open {
+        display: block;
+        animation: fadeInNav 0.2s;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+    }
+
+    .main-nav li {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        text-align: left;
+    }
+
+    .main-nav a {
+        display: block;
+        padding: 16px 24px;
+        font-size: 18px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo a {
+        font-size: 1rem;
+    }
+
+    .user-name {
+        font-size: 0.9rem;
+    }
+
+    .search-box input {
+        font-size: 0.8rem;
+        width: 100px;
+    }
+}
+
+@keyframes fadeInNav {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
